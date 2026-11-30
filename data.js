@@ -1593,7 +1593,9 @@ const PACOTES = [
     "id": "barco",
     "linkPagamento": "https://brazilxcursions.com/passeio/passeio-de-barco-ao-por-do-sol",
     "uf": "RJ",
-    "videos": ["https://www.youtube.com/embed/EV2-BzvyLwE"],
+    "videos": [
+      "https://www.youtube.com/embed/EV2-BzvyLwE"
+    ],
     "titulo": {
       pt: "Passeio de barco ao pôr do sol",
       en: "Sunset Boat Tour",
@@ -1617,7 +1619,7 @@ const PACOTES = [
       fr: "Vivez Rio depuis la mer lors d'une visite partagée de 3 heures dans la Baie de Guanabara, au départ de la Marina da Glória. Choisissez entre l'option du matin, de 10h à 13h — légère et relaxante, parfaite pour les familles, les couples ou les voyageurs seuls — ou le coucher du soleil, à partir de 15h, la visite la plus prisée, avec une lumière dorée et des vues inoubliables directement depuis la mer.\n\nTout au long du parcours, il y a des arrêts pour se baigner dans des eaux calmes, avec un tapis flottant et des nouilles de piscine à disposition, une enceinte Bluetooth diffusant de la bonne musique et un équipage sympathique et expérimenté qui s'occupe de tout. La visite comprend de la caipirinha ou de la bière, des fruits frais, des verres, un réfrigérateur et de la glace.\n\nLes vues passent par le Pain de Sucre et le Christ Rédempteur, vus de la mer, ainsi que des avions atterrissant et décollant de l'aéroport Santos Dumont. Apportez un maillot de bain, une serviette et de la crème solaire — et choisissez si vous préférez le calme du matin ou la magie du coucher du soleil.",
       de: "Erleben Sie Rio vom Meer aus auf einer 3-stündigen gemeinsamen Tour durch die Guanabara-Bucht, ab Marina da Glória. Wählen Sie zwischen der Morgenoption von 10 bis 13 Uhr — leicht und entspannend, perfekt für Familien, Paare oder Alleinreisende — oder dem Sonnenuntergang ab 15 Uhr, der beliebtesten Tour, mit goldenem Licht und unvergesslichen Ausblicken direkt vom Meer.\n\nEntlang der Route gibt es Stopps zum Baden in ruhigem Wasser, mit einer schwimmenden Matte und Poolnudeln zur Verfügung, Bluetooth-Lautsprecher mit guter Musik und einer freundlichen, erfahrenen Crew, die sich um alles kümmert. Die Tour beinhaltet Caipirinha oder Bier, frisches Obst, Becher, Kühler und Eis.\n\nDie Ausblicke gehen am Zuckerhut und am Christus dem Erlöser vorbei, vom Meer aus gesehen, sowie Flugzeuge, die am Santos Dumont Flughafen landen und starten. Nehmen Sie Badekleidung, Handtuch und Sonnencreme mit — und entscheiden Sie, ob Sie den ruhigen Morgen oder die Magie des Sonnenuntergangs bevorzugen."
     },
-    "preco": "R$ 250,00",
+    "preco": "R$ 325,00",
     "duracao": {
       pt: "3 horas — manhã (10h às 13h) ou pôr do sol (a partir das 15h)",
       en: "3 hours — morning (10am to 1pm) or sunset (from 3pm)",
@@ -1626,13 +1628,53 @@ const PACOTES = [
       de: "3 Stunden — morgens (10 bis 13 Uhr) oder Sonnenuntergang (ab 15 Uhr)"
     },
     "inclusos": {
-      pt: ["Caipirinha ou cerveja", "Frutas frescas", "Tapete flutuante e espaguetes de piscina", "Caixa de som Bluetooth", "Copos, cooler e gelo", "Tripulação simpática e experiente"],
-      en: ["Caipirinha or beer", "Fresh fruits", "Floating mat and pool noodles", "Bluetooth speaker", "Cups, cooler and ice", "Friendly and experienced crew"],
-      es: ["Caipirinha o cerveza", "Frutas frescas", "Alfombra flotante y espaguetis de piscina", "Altavoz Bluetooth", "Vasos, cooler y hielo", "Tripulación simpática y experimentada"],
-      fr: ["Caipirinha ou bière", "Fruits frais", "Tapis flottant et nouilles de piscine", "Enceinte Bluetooth", "Verres, réfrigérateur et glace", "Équipage sympathique et expérimenté"],
-      de: ["Caipirinha oder Bier", "Frisches Obst", "Schwimmende Matte und Poolnudeln", "Bluetooth-Lautsprecher", "Becher, Kühler und Eis", "Freundliche und erfahrene Crew"]
+      pt: [
+        "Caipirinha ou cerveja",
+        "Frutas frescas",
+        "Tapete flutuante e espaguetes de piscina",
+        "Caixa de som Bluetooth",
+        "Copos, cooler e gelo",
+        "Tripulação simpática e experiente"
+      ],
+      en: [
+        "Caipirinha or beer",
+        "Fresh fruits",
+        "Floating mat and pool noodles",
+        "Bluetooth speaker",
+        "Cups, cooler and ice",
+        "Friendly and experienced crew"
+      ],
+      es: [
+        "Caipirinha o cerveza",
+        "Frutas frescas",
+        "Alfombra flotante y espaguetis de piscina",
+        "Altavoz Bluetooth",
+        "Vasos, cooler y hielo",
+        "Tripulación simpática y experimentada"
+      ],
+      fr: [
+        "Caipirinha ou bière",
+        "Fruits frais",
+        "Tapis flottant et nouilles de piscine",
+        "Enceinte Bluetooth",
+        "Verres, réfrigérateur et glace",
+        "Équipage sympathique et expérimenté"
+      ],
+      de: [
+        "Caipirinha oder Bier",
+        "Frisches Obst",
+        "Schwimmende Matte und Poolnudeln",
+        "Bluetooth-Lautsprecher",
+        "Becher, Kühler und Eis",
+        "Freundliche und erfahrene Crew"
+      ]
     },
-    "imagens": ["assets/passeios/barco/barco-1.jpg", "assets/passeios/barco/barco-2.jpg", "assets/passeios/barco/barco-3.jpg", "assets/passeios/barco/barco1.jpg"],
+    "imagens": [
+      "assets/passeios/barco/barco-1.jpg",
+      "assets/passeios/barco/barco-2.jpg",
+      "assets/passeios/barco/barco-3.jpg",
+      "assets/passeios/barco/barco1.jpg"
+    ],
     "video": null
   },
 
