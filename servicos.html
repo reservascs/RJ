@@ -288,7 +288,10 @@ footer.site-footer{margin-top:0 !important;}
   </div>
 </footer>
 
-<script src="data.js"></script>
+<script>var DADOS=/^(localhost|127\.0\.0\.1|.*\.github\.io)?$/.test(location.hostname)?'':'https://reservascs.github.io/RJ/';
+document.write('<script src="'+DADOS+'data.js"><\/script>');</script>
+<script>if(typeof PACOTES==='undefined'){DADOS='';document.write('<script src="data.js"><\/script>');}</script>
+<script>if(DADOS&&typeof PACOTES!=='undefined')PACOTES.forEach(function(p){['imagens','videos'].forEach(function(k){if(p[k])p[k]=p[k].map(function(u){return u.indexOf('assets/')===0?DADOS+u:u;});});p.imagemCapa=(p.imagens&&p.imagens[0])||'';});</script>
 <script src="traducoes.js"></script>
 <script src="cart.js"></script>
 <script src="render.js"></script>
