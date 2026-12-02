@@ -1042,7 +1042,9 @@ const PACOTES = [
     "id": "ilha-grande",
     "linkPagamento": "https://brazilxcursions.com/passeio/ilha-grande",
     "uf": "RJ",
-    "videos": ["https://www.youtube.com/embed/RW7OX410RB4"],
+    "videos": [
+      "https://www.youtube.com/embed/RW7OX410RB4"
+    ],
     "titulo": {
       pt: "Ilha Grande",
       en: "Ilha Grande",
@@ -1059,7 +1061,7 @@ const PACOTES = [
       de: "Paradies namens Costa Verde"
     },
     "descricao": {
-      pt: "Se você está no Rio de Janeiro e quer fugir da agitação urbana por um dia, o passeio bate e volta para Ilha Grande é a pedida certa. A Ilha Grande fica a cerca de 2h30 de carro mais travessia de barco a partir da capital. O roteiro permite conhecer algumas das praias da ilha. O ritmo é intenso — saída no início da manhã e retorno no fim do dia — mas recompensa com natureza exuberante e águas cristalinas. Ideal para quem tem pouco tempo, mas não abre mão de um mergulho no paraíso.\n\nRoteiro: busca no hotel a partir das 7h00, chegada ao destino às 11h45 e embarque no cais a partir das 12h00. Visita à Lagoa Azul (uma imensa piscina natural azul-esverdeada com fundo coberto de estrelas do mar, parada para mergulho), Praia de Araçá (praia simples e tranquila cercada por mata nativa), Praia Freguesia de Santana (pequena e encantadora, com águas muito claras) e Praia de Japariz (parada para almoço, com restaurantes à beira mar e opções de frutos do mar). Término do passeio às 18h00, com chegada ao Rio de Janeiro por volta das 21h00.",
+      pt: "Você está no Rio de Janeiro e quer fugir da agitação urbana por um dia? o passeio bate e volta para Ilha Grande é a pedida certa. A Ilha Grande fica a cerca de 2h30 de carro mais travessia de barco a partir da capital. O roteiro permite conhecer algumas das praias da ilha. O ritmo é intenso — saída no início da manhã e retorno no fim do dia — mas recompensa com natureza exuberante e águas cristalinas. Ideal para quem tem pouco tempo, mas não abre mão de um mergulho no paraíso.\n\nRoteiro: busca no hotel a partir das 7h00, chegada ao destino às 11h45 e embarque no cais a partir das 12h00. Visita à Lagoa Azul (uma imensa piscina natural azul-esverdeada com fundo coberto de estrelas do mar, parada para mergulho), Praia de Araçá (praia simples e tranquila cercada por mata nativa), Praia Freguesia de Santana (pequena e encantadora, com águas muito claras) e Praia de Japariz (parada para almoço, com restaurantes à beira mar e opções de frutos do mar). Término do passeio às 18h00, com chegada ao Rio de Janeiro por volta das 21h00.",
       en: "If you're in Rio de Janeiro and want to escape the urban hustle for a day, the day trip to Ilha Grande is the right choice. Ilha Grande is about 2h30 by car plus boat crossing from the capital. The itinerary allows you to visit some of the island's beaches. The pace is intense — departure early in the morning and return at the end of the day — but rewards with lush nature and crystal clear waters. Ideal for those who have little time but don't want to miss a dip in paradise.\n\nItinerary: hotel pickup from 7:00 am, arrival at the destination at 11:45 am and boarding at the pier from 12:00 pm. Visit to Lagoa Azul (a huge blue-green natural pool with a seabed covered in starfish, stop for swimming), Praia de Araçá (simple and quiet beach surrounded by native forest), Praia Freguesia de Santana (small and charming, with very clear waters) and Praia de Japariz (stop for lunch, with seaside restaurants and seafood options). End of the tour at 6:00 pm, arriving in Rio de Janeiro around 9:00 pm.",
       es: "Si estás en Río de Janeiro y quieres escapar del ajetreo urbano por un día, la excursión de ida y vuelta a Ilha Grande es la opción correcta. Ilha Grande está a unas 2h30 en coche más travesía en barco desde la capital. El itinerario permite visitar algunas de las playas de la isla. El ritmo es intenso — salida temprano por la mañana y regreso al final del día — pero recompensa con naturaleza exuberante y aguas cristalinas. Ideal para quienes tienen poco tiempo pero no quieren perderse un baño en el paraíso.\n\nItinerario: recogida en el hotel a partir de las 7:00 h, llegada al destino a las 11:45 h y embarque en el muelle a partir de las 12:00 h. Visita a Lagoa Azul (una enorme piscina natural azul-verdosa con fondo cubierto de estrellas de mar, parada para bañarse), Praia de Araçá (playa sencilla y tranquila rodeada de bosque nativo), Praia Freguesia de Santana (pequeña y encantadora, con aguas muy claras) y Praia de Japariz (parada para almorzar, con restaurantes junto al mar y opciones de mariscos). Fin del paseo a las 18:00 h, llegando a Río de Janeiro alrededor de las 21:00 h.",
       fr: "Si vous êtes à Rio de Janeiro et que vous voulez échapper à l'agitation urbaine pour une journée, l'excursion aller-retour à Ilha Grande est le bon choix. Ilha Grande est à environ 2h30 en voiture plus la traversée en bateau depuis la capitale. L'itinéraire permet de visiter certaines des plages de l'île. Le rythme est intense — départ tôt le matin et retour en fin de journée — mais récompense par une nature luxuriante et des eaux cristallines. Idéal pour ceux qui ont peu de temps mais qui ne veulent pas rater une baignade au paradis.\n\nItinéraire : prise en charge à l'hôtel à partir de 7h00, arrivée à destination à 11h45 et embarquement au quai à partir de 12h00. Visite de Lagoa Azul (une immense piscine naturelle bleu-vert avec un fond couvert d'étoiles de mer, arrêt pour la baignade), Praia de Araçá (plage simple et tranquille entourée de forêt native), Praia Freguesia de Santana (petite et charmante, aux eaux très claires) et Praia de Japariz (arrêt pour le déjeuner, avec des restaurants en bord de mer et des fruits de mer). Fin de l'excursion à 18h00, arrivée à Rio de Janeiro vers 21h00.",
@@ -1074,13 +1076,36 @@ const PACOTES = [
       de: "Ganztägig (Hin- und Rückfahrt) - Hotelabholung um 7 Uhr, Rückkehr nach Rio gegen 21 Uhr; etwa 2h30 mit dem Auto plus Bootsüberfahrt"
     },
     "inclusos": {
-      pt: ["Transfer", "Barco"],
-      en: ["Transfer", "Boat"],
-      es: ["Traslado", "Barco"],
-      fr: ["Transfert", "Bateau"],
-      de: ["Transfer", "Boot"]
+      pt: [
+        "Transfer",
+        "Barco"
+      ],
+      en: [
+        "Transfer",
+        "Boat"
+      ],
+      es: [
+        "Traslado",
+        "Barco"
+      ],
+      fr: [
+        "Transfert",
+        "Bateau"
+      ],
+      de: [
+        "Transfer",
+        "Boot"
+      ]
     },
-    "imagens": ["assets/passeios/ilha-grande/ilha-grande6.jpg", "assets/passeios/ilha-grande/ilha-grande.jpg", "assets/passeios/ilha-grande/ilha-grande1.jpg", "assets/passeios/ilha-grande/ilha-grande2.jpg", "assets/passeios/ilha-grande/ilha-grande3.jpg", "assets/passeios/ilha-grande/ilha-grande4.jpg", "assets/passeios/ilha-grande/ilha-grande5.jpg"],
+    "imagens": [
+      "assets/passeios/ilha-grande/ilha-grande6.jpg",
+      "assets/passeios/ilha-grande/ilha-grande.jpg",
+      "assets/passeios/ilha-grande/ilha-grande1.jpg",
+      "assets/passeios/ilha-grande/ilha-grande2.jpg",
+      "assets/passeios/ilha-grande/ilha-grande3.jpg",
+      "assets/passeios/ilha-grande/ilha-grande4.jpg",
+      "assets/passeios/ilha-grande/ilha-grande5.jpg"
+    ],
     "creditoFoto": "Fotos: Acarolinalopes, CC BY-SA 4.0 (Wikimedia Commons); Fulviusbsas, CC BY-SA 4.0 (Wikimedia Commons); Misstetei, CC BY-SA 3.0 (Wikimedia Commons); anderson-leme-993692175 (Pexels); hikaique (Pexels); pedrosk (Pexels) — uso livre.",
     "video": null
   },
