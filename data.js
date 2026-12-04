@@ -1654,7 +1654,7 @@ const PACOTES = [
     },
     "inclusos": {
       pt: [
-        "Caipirinha ou cerveja",
+        "Água, Caipirinha ou Cerveja",
         "Frutas frescas",
         "Tapete flutuante e espaguetes de piscina",
         "Caixa de som Bluetooth",
