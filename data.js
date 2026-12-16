@@ -994,7 +994,9 @@ const PACOTES = [
     "id": "arraial-cabo",
     "linkPagamento": "https://brazilxcursions.com/passeio/arraial-do-cabo",
     "uf": "RJ",
-    "videos": ["assets/passeios/arraial-cabo/arraial-cabo-video.mp4"],
+    "videos": [
+      "assets/passeios/arraial-cabo/arraial-cabo-video.mp4"
+    ],
     "titulo": {
       pt: "Arraial do Cabo",
       en: "Arraial do Cabo",
@@ -1017,7 +1019,7 @@ const PACOTES = [
       fr: "Découvrez la beauté époustouflante d'Arraial do Cabo avec notre incroyable forfait aller-retour au départ de Rio de Janeiro. Embarquez pour cette aventure inoubliable qui comprend une passionnante excursion en bateau à travers les eaux cristallines de la région, où vous aurez l'occasion d'apprécier des plages paradisiaques, des formations rocheuses impressionnantes et une vie marine exubérante. Laissez-vous séduire par la diversité des nuances de bleu de la mer, contrastant avec le sable blanc, créant un paysage à couper le souffle.\n\nVous aurez la chance d'explorer des endroits comme la Grotte Bleue, la Plage du Phare et les Prainhas du Pontal do Atalaia, des lieux connus pour leur beauté singulière et leur atmosphère paisible. De plus, le déjeuner dans un self-service est inclus ! Des moments inoubliables à Arraial do Cabo, un véritable paradis sur la côte brésilienne, où la nature se montre dans sa forme la plus pure.\n\nItinéraire : prise en charge à l'hôtel à partir de 7h00, arrivée à destination à 11h45 et embarquement au quai à partir de 12h00. L'excursion en bateau visite Prainha do Pontal do Atalaia (l'image symbole d'Arraial do Cabo, avec débarquement sur le sable), Ilha do Farol (classée par l'Institut National de Recherches Spatiales comme l'une des plus belles plages du pays), Praia do Forno (considérée comme l'une des 5 plus belles plages du Brésil, avec arrêt pour la baignade), Gruta Azul (30 mètres de long et 15 de haut, avec des reflets dorés et argentés), Fenda de Nossa Senhora et Pedra do Perfil do Gorila. Fin de l'excursion à 18h00, arrivée à Rio de Janeiro vers 21h00.\n\nLa Municipalité d'Arraial do Cabo facture une taxe individuelle d'utilisation du quai de R$ 35,00 par personne, qui n'est pas incluse dans le prix du forfait et se paie uniquement en espèces. Le tour nautique est soumis à l'autorisation de la Capitainerie des Ports (Marine brésilienne), qui peut interdire le départ des bateaux pour des raisons climatiques ; dans ce cas, le montant de l'excursion en bateau est remboursé et une excursion alternative sur deux plages est proposée.",
       de: "Entdecken Sie die atemberaubende Schönheit von Arraial do Cabo mit unserem unglaublichen Tagesausflugspaket ab Rio de Janeiro. Begeben Sie sich auf dieses unvergessliche Abenteuer, das eine aufregende Bootstour durch das kristallklare Wasser der Region beinhaltet, wo Sie die Gelegenheit haben, paradiesische Strände, beeindruckende Felsformationen und eine üppige Meeresfauna zu genießen. Lassen Sie sich von der Vielfalt der Blautöne des Meeres verzaubern, die mit dem weißen Sand kontrastieren und eine atemberaubende Kulisse schaffen.\n\nSie haben die Möglichkeit, Orte wie die Blaue Grotte, den Farol-Strand und die Prainhas do Pontal do Atalaia zu erkunden, Orte, die für ihre einzigartige Schönheit und ruhige Atmosphäre bekannt sind. Außerdem ist das Mittagessen in einem Selbstbedienungsrestaurant inbegriffen! Unvergessliche Momente in Arraial do Cabo, einem wahren Paradies an der brasilianischen Küste, wo sich die Natur in ihrer reinsten Form zeigt.\n\nReiseroute: Hotelabholung ab 7:00 Uhr, Ankunft am Zielort um 11:45 Uhr und Einschiffung am Pier ab 12:00 Uhr. Die Bootstour besucht Prainha do Pontal do Atalaia (das Symbolbild von Arraial do Cabo, mit Landung auf dem Sand), Ilha do Farol (vom Nationalen Institut für Weltraumforschung als einer der schönsten Strände des Landes eingestuft), Praia do Forno (einer der 5 schönsten Strände Brasiliens, mit Badeaufenthalt), Gruta Azul (30 Meter lang und 15 Meter hoch, mit goldenen und silbernen Reflexen), Fenda de Nossa Senhora und Pedra do Perfil do Gorila. Ende der Tour um 18:00 Uhr, Ankunft in Rio de Janeiro gegen 21:00 Uhr.\n\nDie Stadtverwaltung von Arraial do Cabo erhebt eine individuelle Pier-Nutzungsgebühr von R$ 35,00 pro Person, die nicht im Paketpreis enthalten ist und nur in bar bezahlt wird. Die Bootstour unterliegt der Genehmigung der Hafenbehörde (Brasilianische Marine), die die Ausfahrt der Boote aus Wettergründen untersagen kann; in diesem Fall wird der Betrag für die Bootstour erstattet und eine alternative Tour zu zwei Stränden angeboten."
     },
-    "preco": "R$ 300,00",
+    "preco": "R$ 320,00",
     "duracao": {
       pt: "Dia inteiro (bate e volta) - saída do hotel às 7h, retorno ao Rio por volta das 21h",
       en: "Full day (round trip) - hotel pickup at 7am, return to Rio around 9pm",
@@ -1026,13 +1028,36 @@ const PACOTES = [
       de: "Ganztägig (Hin- und Rückfahrt) - Hotelabholung um 7 Uhr, Rückkehr nach Rio gegen 21 Uhr"
     },
     "inclusos": {
-      pt: ["Passeio de barco", "Almoço (self-service, Restaurante Saborear)"],
-      en: ["Boat tour", "Lunch (self-service, Saborear Restaurant)"],
-      es: ["Paseo en barco", "Almuerzo (self-service, Restaurante Saborear)"],
-      fr: ["Excursion en bateau", "Déjeuner (self-service, Restaurant Saborear)"],
-      de: ["Bootstour", "Mittagessen (Selbstbedienung, Restaurant Saborear)"]
+      pt: [
+        "Passeio de barco",
+        "Almoço (self-service, Restaurante Saborear)"
+      ],
+      en: [
+        "Boat tour",
+        "Lunch (self-service, Saborear Restaurant)"
+      ],
+      es: [
+        "Paseo en barco",
+        "Almuerzo (self-service, Restaurante Saborear)"
+      ],
+      fr: [
+        "Excursion en bateau",
+        "Déjeuner (self-service, Restaurant Saborear)"
+      ],
+      de: [
+        "Bootstour",
+        "Mittagessen (Selbstbedienung, Restaurant Saborear)"
+      ]
     },
-    "imagens": ["assets/passeios/arraial-cabo/arraial-cabo-1.jpg", "assets/passeios/arraial-cabo/arraial-cabo-2.jpg", "assets/passeios/arraial-cabo/arraial-cabo-3.jpg", "assets/passeios/arraial-cabo/arraial-cabo-4.jpg", "assets/passeios/arraial-cabo/arraial-cabo-5.jpg", "assets/passeios/arraial-cabo/arraial-cabo-6.jpg", "assets/passeios/arraial-cabo/arraial-cabo-7.jpg"],
+    "imagens": [
+      "assets/passeios/arraial-cabo/arraial-cabo-1.jpg",
+      "assets/passeios/arraial-cabo/arraial-cabo-2.jpg",
+      "assets/passeios/arraial-cabo/arraial-cabo-3.jpg",
+      "assets/passeios/arraial-cabo/arraial-cabo-4.jpg",
+      "assets/passeios/arraial-cabo/arraial-cabo-5.jpg",
+      "assets/passeios/arraial-cabo/arraial-cabo-6.jpg",
+      "assets/passeios/arraial-cabo/arraial-cabo-7.jpg"
+    ],
     "creditoFoto": "Fotos: Gabriel Castaldini, CC BY-SA 3.0 (Wikimedia Commons); Zeca Souza (Pexels); jonathanborba (Pexels); leomarcal (Pexels); leticia-azevedo (Pexels); leticia-azevedo1 (Pexels); zeca-souza (Pexels) — uso livre.",
     "video": null
   },
@@ -1067,7 +1092,7 @@ const PACOTES = [
       fr: "Si vous êtes à Rio de Janeiro et que vous voulez échapper à l'agitation urbaine pour une journée, l'excursion aller-retour à Ilha Grande est le bon choix. Ilha Grande est à environ 2h30 en voiture plus la traversée en bateau depuis la capitale. L'itinéraire permet de visiter certaines des plages de l'île. Le rythme est intense — départ tôt le matin et retour en fin de journée — mais récompense par une nature luxuriante et des eaux cristallines. Idéal pour ceux qui ont peu de temps mais qui ne veulent pas rater une baignade au paradis.\n\nItinéraire : prise en charge à l'hôtel à partir de 7h00, arrivée à destination à 11h45 et embarquement au quai à partir de 12h00. Visite de Lagoa Azul (une immense piscine naturelle bleu-vert avec un fond couvert d'étoiles de mer, arrêt pour la baignade), Praia de Araçá (plage simple et tranquille entourée de forêt native), Praia Freguesia de Santana (petite et charmante, aux eaux très claires) et Praia de Japariz (arrêt pour le déjeuner, avec des restaurants en bord de mer et des fruits de mer). Fin de l'excursion à 18h00, arrivée à Rio de Janeiro vers 21h00.",
       de: "Wenn Sie in Rio de Janeiro sind und für einen Tag der städtischen Hektik entfliehen möchten, ist der Tagesausflug nach Ilha Grande die richtige Wahl. Ilha Grande liegt etwa 2h30 mit dem Auto plus Bootsüberfahrt von der Hauptstadt entfernt. Die Route ermöglicht es, einige der Strände der Insel zu besuchen. Das Tempo ist intensiv — Abfahrt am frühen Morgen und Rückkehr am Ende des Tages — aber belohnt mit üppiger Natur und kristallklarem Wasser. Ideal für diejenigen, die wenig Zeit haben, aber ein Bad im Paradies nicht verpassen möchten.\n\nReiseroute: Hotelabholung ab 7:00 Uhr, Ankunft am Zielort um 11:45 Uhr und Einschiffung am Pier ab 12:00 Uhr. Besuch der Lagoa Azul (ein riesiges blaugrünes Naturbad mit einem mit Seesternen bedeckten Meeresboden, Badeaufenthalt), Praia de Araçá (einfacher und ruhiger Strand umgeben von einheimischem Wald), Praia Freguesia de Santana (klein und charmant, mit sehr klarem Wasser) und Praia de Japariz (Mittagspause mit Restaurants am Meer und Meeresfrüchteoptionen). Ende der Tour um 18:00 Uhr, Ankunft in Rio de Janeiro gegen 21:00 Uhr."
     },
-    "preco": "R$ 300,00",
+    "preco": "R$ 320,00",
     "duracao": {
       pt: "Dia inteiro (bate e volta) - saída do hotel às 7h, retorno ao Rio por volta das 21h; aproximadamente 2h30 de carro mais travessia de barco",
       en: "Full day (round trip) - hotel pickup at 7am, return to Rio around 9pm; approximately 2h30 by car plus boat crossing",
@@ -1884,29 +1909,156 @@ const PACOTES = [
     "id": "city-tour",
     "linkPagamento": "https://brazilxcursions.com/passeio/city-tour",
     "uf": "RJ",
-    "videos": ["https://www.youtube.com/embed/BNM5iZDiAmE"],
-    "titulo": {"pt":"City Tour - Rio de Janeiro","en":"City Tour - Rio de Janeiro","es":"City Tour - Río de Janeiro","fr":"City Tour - Rio de Janeiro","de":"City-Tour - Rio de Janeiro"},
+    "videos": [
+      "https://www.youtube.com/embed/BNM5iZDiAmE"
+    ],
+    "titulo": {
+      pt: "City Tour - Rio de Janeiro",
+      en: "City Tour - Rio de Janeiro",
+      es: "City Tour - Río de Janeiro",
+      fr: "City Tour - Rio de Janeiro",
+      de: "City-Tour - Rio de Janeiro"
+    },
     "categoria": "cultura/cidade",
-    "tagline": {"pt":"Conheça o Rio em um passeio completo e inesquecível!","en":"Discover Rio on a complete and unforgettable tour!","es":"¡Descubre Río en un paseo completo e inolvidable!","fr":"Découvrez Rio lors d'une excursion complète et inoubliable !","de":"Entdecken Sie Rio auf einer kompletten und unvergesslichen Tour!"},
-    "descricao": {"pt":"Conheça os principais pontos turísticos do Rio de Janeiro com receptividade, alegria e muito astral! O Rio de Janeiro deixa a todos maravilhados com sua natureza, história e arquitetura, e nesse passeio você poderá desfrutar do melhor que a cidade maravilhosa pode oferecer.\n\nDescubra os principais ícones da Cidade Maravilhosa com hospitalidade, alegria e energia contagiante. Neste City Tour exclusivo, você vivenciará o que há de melhor na capital carioca em uma experiência confortável, organizada e cheia de boas energias. O passeio é conduzido por um especialista em turismo, formado pela Universidade Estácio de Sá e apaixonado por sua profissão, fluente em português, inglês e espanhol.\n\nRoteiro: Escadaria Selarón, Catedral Metropolitana, Maracanã (visita externa) e Cristo Redentor, com almoço incluso (bebidas e sobremesas não incluídas). O passeio começa por volta das 07h30 da manhã e tem duração de 4 horas.\n\nCondições gerais: reservas com mínimo de 1 dia de antecedência; não há número mínimo de participantes; embarque na orla de Copacabana; pagamento via cartão ou Pix; participantes devem portar documento de identidade original.","en":"Get to know the main sights of Rio de Janeiro with warmth, joy and great energy! Rio de Janeiro amazes everyone with its nature, history and architecture, and on this tour you can enjoy the best that the marvelous city has to offer.\n\nDiscover the main icons of the Marvelous City with hospitality, joy and contagious energy. On this exclusive City Tour, you'll experience the best of Rio's capital in a comfortable, well-organized experience full of good vibes. The tour is led by a tourism specialist, a graduate of Estácio de Sá University who is passionate about his profession and fluent in Portuguese, English and Spanish.\n\nItinerary: Selarón Steps, Metropolitan Cathedral, Maracanã (external visit) and Christ the Redeemer, with lunch included (drinks and desserts not included). The tour starts around 7:30 am and lasts 4 hours.\n\nGeneral conditions: bookings at least 1 day in advance; no minimum number of participants; pick-up along the Copacabana shore; payment by card or Pix; participants must carry an original ID document.","es":"¡Conoce los principales puntos turísticos de Río de Janeiro con hospitalidad, alegría y mucho ánimo! Río de Janeiro maravilla a todos con su naturaleza, historia y arquitectura, y en este paseo podrás disfrutar de lo mejor que la ciudad maravillosa puede ofrecer.\n\nDescubre los principales íconos de la Ciudad Maravillosa con hospitalidad, alegría y energía contagiosa. En este City Tour exclusivo, vivirás lo mejor de la capital carioca en una experiencia cómoda, organizada y llena de buenas energías. El paseo es conducido por un especialista en turismo, graduado por la Universidad Estácio de Sá y apasionado por su profesión, fluido en portugués, inglés y español.\n\nItinerario: Escalera de Selarón, Catedral Metropolitana, Maracaná (visita externa) y Cristo Redentor, con almuerzo incluido (bebidas y postres no incluidos). El paseo comienza alrededor de las 7:30 de la mañana y dura 4 horas.\n\nCondiciones generales: reservas con mínimo 1 día de antelación; no hay número mínimo de participantes; recogida en la orilla de Copacabana; pago con tarjeta o Pix; los participantes deben portar documento de identidad original.","fr":"Découvrez les principaux sites touristiques de Rio de Janeiro avec chaleur, joie et beaucoup d'entrain ! Rio de Janeiro émerveille tout le monde par sa nature, son histoire et son architecture, et lors de cette excursion vous pourrez profiter du meilleur de la ville merveilleuse.\n\nDécouvrez les principales icônes de la Ville Merveilleuse avec hospitalité, joie et une énergie contagieuse. Lors de ce City Tour exclusif, vous vivrez le meilleur de la capitale carioca dans une expérience confortable, bien organisée et pleine de bonnes ondes. La visite est menée par un spécialiste du tourisme, diplômé de l'Université Estácio de Sá et passionné par son métier, parlant couramment portugais, anglais et espagnol.\n\nItinéraire : l'escalier Selarón, la cathédrale métropolitaine, le Maracanã (visite extérieure) et le Christ Rédempteur, déjeuner inclus (boissons et desserts non inclus). La visite commence vers 7h30 du matin et dure 4 heures.\n\nConditions générales : réservations au moins 1 jour à l'avance ; pas de nombre minimum de participants ; prise en charge le long du front de mer de Copacabana ; paiement par carte ou Pix ; les participants doivent présenter une pièce d'identité originale.","de":"Lernen Sie die wichtigsten Sehenswürdigkeiten von Rio de Janeiro mit Herzlichkeit, Freude und viel guter Laune kennen! Rio de Janeiro begeistert alle mit seiner Natur, Geschichte und Architektur, und auf dieser Tour genießen Sie das Beste, was die wunderbare Stadt zu bieten hat.\n\nEntdecken Sie die wichtigsten Wahrzeichen der Wunderbaren Stadt mit Gastfreundschaft, Freude und ansteckender Energie. Auf dieser exklusiven City-Tour erleben Sie das Beste der Hauptstadt der Cariocas in einem komfortablen, gut organisierten Erlebnis voller guter Laune. Die Tour wird von einem Tourismus-Experten geleitet, einem Absolventen der Estácio-de-Sá-Universität, der seinen Beruf mit Leidenschaft ausübt und fließend Portugiesisch, Englisch und Spanisch spricht.\n\nRoute: Selarón-Treppe, die Kathedrale von Rio, das Maracanã-Stadion (von außen) und die Christusstatue, Mittagessen inbegriffen (Getränke und Desserts nicht inbegriffen). Die Tour beginnt gegen 7:30 Uhr morgens und dauert 4 Stunden.\n\nAllgemeine Bedingungen: Buchung mindestens 1 Tag im Voraus; keine Mindestteilnehmerzahl; Abholung entlang der Uferpromenade von Copacabana; Zahlung per Karte oder Pix; die Teilnehmer müssen ein Original-Ausweisdokument mitführen."},
-    "preco": "R$ 500,00",
-    "duracao": {"pt":"Aproximadamente 4 horas, início por volta das 7h30","en":"About 4 hours, starting around 7:30 am","es":"Aproximadamente 4 horas, inicio alrededor de las 7:30","fr":"Environ 4 heures, départ vers 7h30","de":"Etwa 4 Stunden, Beginn gegen 7:30 Uhr"},
-    "inclusos": {"pt":["Transporte em veículo climatizado (van ou carro)","Guia de turismo credenciado (português, espanhol e inglês)","Ingressos para os atrativos visitados","Almoço buffet self-service"],"en":["Transport in air-conditioned vehicle (van or car)","Accredited tour guide (Portuguese, Spanish and English)","Tickets for the attractions visited","Self-service buffet lunch"],"es":["Transporte en vehículo climatizado (van o coche)","Guía de turismo acreditado (portugués, español e inglés)","Entradas para los atractivos visitados","Almuerzo buffet self-service"],"fr":["Transport en véhicule climatisé (van ou voiture)","Guide touristique agréé (portugais, espagnol et anglais)","Billets pour les attractions visitées","Déjeuner buffet en self-service"],"de":["Transport im klimatisierten Fahrzeug (Van oder Auto)","Akkreditierter Reiseführer (Portugiesisch, Spanisch und Englisch)","Eintrittskarten für die besuchten Attraktionen","Mittagessen als Selbstbedienungsbuffet"]},
-    "imagens": ["assets/passeios/city-tour/city-tour-1.jpg", "assets/passeios/city-tour/city-tour-2.jpg", "assets/passeios/city-tour/city-tour-3.jpg", "assets/passeios/city-tour/city-tour-4.jpg", "assets/passeios/city-tour/city-tour-5.jpg", "assets/passeios/city-tour/city-tour-6.jpg", "assets/passeios/city-tour/city-tour-7.jpg"],
+    "tagline": {
+      pt: "Conheça o Rio em um passeio completo e inesquecível!",
+      en: "Discover Rio on a complete and unforgettable tour!",
+      es: "¡Descubre Río en un paseo completo e inolvidable!",
+      fr: "Découvrez Rio lors d'une excursion complète et inoubliable !",
+      de: "Entdecken Sie Rio auf einer kompletten und unvergesslichen Tour!"
+    },
+    "descricao": {
+      pt: "Conheça os principais pontos turísticos do Rio de Janeiro com receptividade, alegria e muito astral! O Rio de Janeiro deixa a todos maravilhados com sua natureza, história e arquitetura, e nesse passeio você poderá desfrutar do melhor que a cidade maravilhosa pode oferecer.\n\nDescubra os principais ícones da Cidade Maravilhosa com hospitalidade, alegria e energia contagiante. Neste City Tour exclusivo, você vivenciará o que há de melhor na capital carioca em uma experiência confortável, organizada e cheia de boas energias. O passeio é conduzido por um especialista em turismo, formado pela Universidade Estácio de Sá e apaixonado por sua profissão, fluente em português, inglês e espanhol.\n\nRoteiro: Escadaria Selarón, Catedral Metropolitana, Maracanã (visita externa) e Cristo Redentor, com almoço incluso (bebidas e sobremesas não incluídas). O passeio começa por volta das 07h30 da manhã e tem duração de 4 horas.\n\nOpção Sem visita ao Pão de Açúcar: R$350, favor nos contatar para optar\n\nCondições gerais: reservas com mínimo de 1 dia de antecedência; não há número mínimo de participantes; embarque na orla de Copacabana; pagamento via cartão ou Pix; participantes devem portar documento de identidade original.",
+      en: "Get to know the main sights of Rio de Janeiro with warmth, joy and great energy! Rio de Janeiro amazes everyone with its nature, history and architecture, and on this tour you can enjoy the best that the marvelous city has to offer.\n\nDiscover the main icons of the Marvelous City with hospitality, joy and contagious energy. On this exclusive City Tour, you'll experience the best of Rio's capital in a comfortable, well-organized experience full of good vibes. The tour is led by a tourism specialist, a graduate of Estácio de Sá University who is passionate about his profession and fluent in Portuguese, English and Spanish.\n\nItinerary: Selarón Steps, Metropolitan Cathedral, Maracanã (external visit) and Christ the Redeemer, with lunch included (drinks and desserts not included). The tour starts around 7:30 am and lasts 4 hours.\n\nGeneral conditions: bookings at least 1 day in advance; no minimum number of participants; pick-up along the Copacabana shore; payment by card or Pix; participants must carry an original ID document.",
+      es: "¡Conoce los principales puntos turísticos de Río de Janeiro con hospitalidad, alegría y mucho ánimo! Río de Janeiro maravilla a todos con su naturaleza, historia y arquitectura, y en este paseo podrás disfrutar de lo mejor que la ciudad maravillosa puede ofrecer.\n\nDescubre los principales íconos de la Ciudad Maravillosa con hospitalidad, alegría y energía contagiosa. En este City Tour exclusivo, vivirás lo mejor de la capital carioca en una experiencia cómoda, organizada y llena de buenas energías. El paseo es conducido por un especialista en turismo, graduado por la Universidad Estácio de Sá y apasionado por su profesión, fluido en portugués, inglés y español.\n\nItinerario: Escalera de Selarón, Catedral Metropolitana, Maracaná (visita externa) y Cristo Redentor, con almuerzo incluido (bebidas y postres no incluidos). El paseo comienza alrededor de las 7:30 de la mañana y dura 4 horas.\n\nCondiciones generales: reservas con mínimo 1 día de antelación; no hay número mínimo de participantes; recogida en la orilla de Copacabana; pago con tarjeta o Pix; los participantes deben portar documento de identidad original.",
+      fr: "Découvrez les principaux sites touristiques de Rio de Janeiro avec chaleur, joie et beaucoup d'entrain ! Rio de Janeiro émerveille tout le monde par sa nature, son histoire et son architecture, et lors de cette excursion vous pourrez profiter du meilleur de la ville merveilleuse.\n\nDécouvrez les principales icônes de la Ville Merveilleuse avec hospitalité, joie et une énergie contagieuse. Lors de ce City Tour exclusif, vous vivrez le meilleur de la capitale carioca dans une expérience confortable, bien organisée et pleine de bonnes ondes. La visite est menée par un spécialiste du tourisme, diplômé de l'Université Estácio de Sá et passionné par son métier, parlant couramment portugais, anglais et espagnol.\n\nItinéraire : l'escalier Selarón, la cathédrale métropolitaine, le Maracanã (visite extérieure) et le Christ Rédempteur, déjeuner inclus (boissons et desserts non inclus). La visite commence vers 7h30 du matin et dure 4 heures.\n\nConditions générales : réservations au moins 1 jour à l'avance ; pas de nombre minimum de participants ; prise en charge le long du front de mer de Copacabana ; paiement par carte ou Pix ; les participants doivent présenter une pièce d'identité originale.",
+      de: "Lernen Sie die wichtigsten Sehenswürdigkeiten von Rio de Janeiro mit Herzlichkeit, Freude und viel guter Laune kennen! Rio de Janeiro begeistert alle mit seiner Natur, Geschichte und Architektur, und auf dieser Tour genießen Sie das Beste, was die wunderbare Stadt zu bieten hat.\n\nEntdecken Sie die wichtigsten Wahrzeichen der Wunderbaren Stadt mit Gastfreundschaft, Freude und ansteckender Energie. Auf dieser exklusiven City-Tour erleben Sie das Beste der Hauptstadt der Cariocas in einem komfortablen, gut organisierten Erlebnis voller guter Laune. Die Tour wird von einem Tourismus-Experten geleitet, einem Absolventen der Estácio-de-Sá-Universität, der seinen Beruf mit Leidenschaft ausübt und fließend Portugiesisch, Englisch und Spanisch spricht.\n\nRoute: Selarón-Treppe, die Kathedrale von Rio, das Maracanã-Stadion (von außen) und die Christusstatue, Mittagessen inbegriffen (Getränke und Desserts nicht inbegriffen). Die Tour beginnt gegen 7:30 Uhr morgens und dauert 4 Stunden.\n\nAllgemeine Bedingungen: Buchung mindestens 1 Tag im Voraus; keine Mindestteilnehmerzahl; Abholung entlang der Uferpromenade von Copacabana; Zahlung per Karte oder Pix; die Teilnehmer müssen ein Original-Ausweisdokument mitführen."
+    },
+    "preco": "R$ 550,00",
+    "duracao": {
+      pt: "Aproximadamente 4 horas, início por volta das 7h30",
+      en: "About 4 hours, starting around 7:30 am",
+      es: "Aproximadamente 4 horas, inicio alrededor de las 7:30",
+      fr: "Environ 4 heures, départ vers 7h30",
+      de: "Etwa 4 Stunden, Beginn gegen 7:30 Uhr"
+    },
+    "inclusos": {
+      pt: [
+        "Transporte em veículo climatizado (van ou carro)",
+        "Guia de turismo credenciado (português, espanhol e inglês)",
+        "Ingressos para os atrativos visitados",
+        "Almoço buffet self-service"
+      ],
+      en: [
+        "Transport in air-conditioned vehicle (van or car)",
+        "Accredited tour guide (Portuguese, Spanish and English)",
+        "Tickets for the attractions visited",
+        "Self-service buffet lunch"
+      ],
+      es: [
+        "Transporte en vehículo climatizado (van o coche)",
+        "Guía de turismo acreditado (portugués, español e inglés)",
+        "Entradas para los atractivos visitados",
+        "Almuerzo buffet self-service"
+      ],
+      fr: [
+        "Transport en véhicule climatisé (van ou voiture)",
+        "Guide touristique agréé (portugais, espagnol et anglais)",
+        "Billets pour les attractions visitées",
+        "Déjeuner buffet en self-service"
+      ],
+      de: [
+        "Transport im klimatisierten Fahrzeug (Van oder Auto)",
+        "Akkreditierter Reiseführer (Portugiesisch, Spanisch und Englisch)",
+        "Eintrittskarten für die besuchten Attraktionen",
+        "Mittagessen als Selbstbedienungsbuffet"
+      ]
+    },
+    "imagens": [
+      "assets/passeios/city-tour/city-tour-1.jpg",
+      "assets/passeios/city-tour/city-tour-2.jpg",
+      "assets/passeios/city-tour/city-tour-3.jpg",
+      "assets/passeios/city-tour/city-tour-4.jpg",
+      "assets/passeios/city-tour/city-tour-5.jpg",
+      "assets/passeios/city-tour/city-tour-6.jpg",
+      "assets/passeios/city-tour/city-tour-7.jpg"
+    ]
   },
   {
     "id": "petropolis",
     "linkPagamento": "https://brazilxcursions.com/passeio/petropolis-cidade-imperial",
     "uf": "RJ",
-    "videos": ["https://www.youtube.com/embed/VKcgPMt392s"],
-    "titulo": {"pt":"Petrópolis: A Cidade Imperial","en":"Petrópolis: The Imperial City","es":"Petrópolis: La Ciudad Imperial","fr":"Petrópolis : la Cité impériale","de":"Petrópolis: Die Kaiserstadt"},
+    "videos": [
+      "https://www.youtube.com/embed/VKcgPMt392s"
+    ],
+    "titulo": {
+      pt: "Petrópolis: A Cidade Imperial",
+      en: "Petrópolis: The Imperial City",
+      es: "Petrópolis: La Ciudad Imperial",
+      fr: "Petrópolis : la Cité impériale",
+      de: "Petrópolis: Die Kaiserstadt"
+    },
     "categoria": "cultura/cidade",
-    "tagline": {"pt":"Venha conhecer a história do nosso querido Brasil!","en":"Come discover the history of our beloved Brazil!","es":"¡Ven a conocer la historia de nuestro querido Brasil!","fr":"Venez découvrir l'histoire de notre cher Brésil !","de":"Entdecken Sie die Geschichte unseres geliebten Brasiliens!"},
-    "descricao": {"pt":"Venha vivenciar esse capítulo único na história brasileira e mundial. São mais de 200 anos de história em um dia! Conheça fatos marcantes do primeiro império tropical da história contemporânea. Petrópolis Imperial, 200 anos em um dia!\n\nDuração de aproximadamente 12 horas (incluindo deslocamento), com ponto de encontro em Copacabana e saída às 8 horas.\n\nRoteiro: Catedral São Pedro de Alcântara, Casa do Alemão, Cervejaria Bohemia com 3 degustações (de quinta a domingo), Palácio Imperial, Casa de Santos Dumont (visitação externa), Palácio de Cristal, Palácio Quitandinha (visitação externa) e Casa de Chocolate Katz.","en":"Come experience this unique chapter in Brazilian and world history. More than 200 years of history in a single day! Discover remarkable facts about the first tropical empire in contemporary history. Imperial Petrópolis, 200 years in one day!\n\nDuration of approximately 12 hours (including travel), with the meeting point in Copacabana and departure at 8 am.\n\nItinerary: São Pedro de Alcântara Cathedral, Casa do Alemão, Bohemia Brewery with 3 tastings (Thursday to Sunday), Imperial Palace, Santos Dumont House (external visit), Crystal Palace, Quitandinha Palace (external visit) and Katz Chocolate House.","es":"Ven a vivir este capítulo único en la historia brasileña y mundial. ¡Más de 200 años de historia en un día! Conoce hechos marcantes del primer imperio tropical de la historia contemporánea. ¡Petrópolis Imperial, 200 años en un día!\n\nDuración de aproximadamente 12 horas (incluyendo el desplazamiento), con punto de encuentro en Copacabana y salida a las 8 horas.\n\nItinerario: Catedral São Pedro de Alcântara, Casa do Alemão, Cervecería Bohemia con 3 degustaciones (de jueves a domingo), Palacio Imperial, Casa de Santos Dumont (visita externa), Palacio de Cristal, Palacio Quitandinha (visita externa) y Casa de Chocolate Katz.","fr":"Venez vivre ce chapitre unique de l'histoire brésilienne et mondiale. Plus de 200 ans d'histoire en une seule journée ! Découvrez des faits marquants du premier empire tropical de l'histoire contemporaine. Petrópolis impériale, 200 ans en un jour !\n\nDurée d'environ 12 heures (déplacement inclus), avec point de rencontre à Copacabana et départ à 8 heures.\n\nItinéraire : cathédrale São Pedro de Alcântara, Casa do Alemão, brasserie Bohemia avec 3 dégustations (du jeudi au dimanche), Palais impérial, maison de Santos Dumont (visite extérieure), Palais de Cristal, Palais Quitandinha (visite extérieure) et maison du chocolat Katz.","de":"Erleben Sie dieses einzigartige Kapitel der brasilianischen und der Weltgeschichte. Über 200 Jahre Geschichte an einem einzigen Tag! Entdecken Sie prägende Ereignisse des ersten tropischen Kaiserreichs der Neuzeit. Das kaiserliche Petrópolis, 200 Jahre an einem Tag!\n\nDauer von etwa 12 Stunden (inklusive Anfahrt), mit Treffpunkt in Copacabana und Abfahrt um 8 Uhr.\n\nRoute: Kathedrale São Pedro de Alcântara, Casa do Alemão, Bohemia-Brauerei mit 3 Verkostungen (Donnerstag bis Sonntag), Kaiserpalast, Haus von Santos Dumont (von außen), Kristallpalast, Quitandinha-Palast (von außen) und Katz-Schokoladenhaus."},
-    "preco": "R$ 300,00",
-    "duracao": {"pt":"Aproximadamente 12 horas (incluindo deslocamento), saindo de Copacabana às 8h","en":"Approximately 12 hours (including travel), departing from Copacabana at 8 am","es":"Aproximadamente 12 horas (incluyendo el desplazamiento), saliendo de Copacabana a las 8h","fr":"Environ 12 heures (déplacement inclus), départ de Copacabana à 8h","de":"Etwa 12 Stunden (inkl. Anfahrt), Abfahrt von Copacabana um 8 Uhr"},
-    "inclusos": {"pt":["Transporte executivo","Guia de turismo credenciado","Almoço"],"en":["Executive transport","Accredited tour guide","Lunch"],"es":["Transporte ejecutivo","Guía de turismo acreditado","Almuerzo"],"fr":["Transport exécutif","Guide touristique agréé","Déjeuner"],"de":["Executive-Transport","Akkreditierter Reiseführer","Mittagessen"]},
-    "imagens": ["assets/passeios/petropolis/pet-just-a-brazilian-man-from-brazil-cc-by-2-0.jpg", "assets/passeios/petropolis/pet-owner-cc-by-sa-3-0.jpg", "assets/passeios/petropolis/pet-pexels-compt-br-djalmaphotos.jpg", "assets/passeios/petropolis/pet-pexels-compt-br-jorginho-dj-2159500244.jpg", "assets/passeios/petropolis/pet-pexels-compt-br-juliana-crillanovick-10474342.jpg", "assets/passeios/petropolis/pet-vin-cius94-cc-by-sa-4-0.jpg", "assets/passeios/petropolis/petr-pexels-compt-br-rodrigo-hammes-49914501.jpg", "assets/passeios/petropolis/petro-vin-cius94-cc-by-sa-4-0.jpg", "assets/passeios/petropolis/pierre-andr-cc-by-sa-4-0.jpg"],
+    "tagline": {
+      pt: "Venha conhecer a história do nosso querido Brasil!",
+      en: "Come discover the history of our beloved Brazil!",
+      es: "¡Ven a conocer la historia de nuestro querido Brasil!",
+      fr: "Venez découvrir l'histoire de notre cher Brésil !",
+      de: "Entdecken Sie die Geschichte unseres geliebten Brasiliens!"
+    },
+    "descricao": {
+      pt: "Venha vivenciar esse capítulo único na história brasileira e mundial. São mais de 200 anos de história em um dia! Conheça fatos marcantes do primeiro império tropical da história contemporânea. Petrópolis Imperial, 200 anos em um dia!\n\nDuração de aproximadamente 12 horas (incluindo deslocamento), com ponto de encontro em Copacabana e saída às 8 horas.\n\nRoteiro: Catedral São Pedro de Alcântara, Casa do Alemão, Cervejaria Bohemia com 3 degustações (de quinta a domingo), Palácio Imperial, Casa de Santos Dumont (visitação externa), Palácio de Cristal, Palácio Quitandinha (visitação externa) e Casa de Chocolate Katz.",
+      en: "Come experience this unique chapter in Brazilian and world history. More than 200 years of history in a single day! Discover remarkable facts about the first tropical empire in contemporary history. Imperial Petrópolis, 200 years in one day!\n\nDuration of approximately 12 hours (including travel), with the meeting point in Copacabana and departure at 8 am.\n\nItinerary: São Pedro de Alcântara Cathedral, Casa do Alemão, Bohemia Brewery with 3 tastings (Thursday to Sunday), Imperial Palace, Santos Dumont House (external visit), Crystal Palace, Quitandinha Palace (external visit) and Katz Chocolate House.",
+      es: "Ven a vivir este capítulo único en la historia brasileña y mundial. ¡Más de 200 años de historia en un día! Conoce hechos marcantes del primer imperio tropical de la historia contemporánea. ¡Petrópolis Imperial, 200 años en un día!\n\nDuración de aproximadamente 12 horas (incluyendo el desplazamiento), con punto de encuentro en Copacabana y salida a las 8 horas.\n\nItinerario: Catedral São Pedro de Alcântara, Casa do Alemão, Cervecería Bohemia con 3 degustaciones (de jueves a domingo), Palacio Imperial, Casa de Santos Dumont (visita externa), Palacio de Cristal, Palacio Quitandinha (visita externa) y Casa de Chocolate Katz.",
+      fr: "Venez vivre ce chapitre unique de l'histoire brésilienne et mondiale. Plus de 200 ans d'histoire en une seule journée ! Découvrez des faits marquants du premier empire tropical de l'histoire contemporaine. Petrópolis impériale, 200 ans en un jour !\n\nDurée d'environ 12 heures (déplacement inclus), avec point de rencontre à Copacabana et départ à 8 heures.\n\nItinéraire : cathédrale São Pedro de Alcântara, Casa do Alemão, brasserie Bohemia avec 3 dégustations (du jeudi au dimanche), Palais impérial, maison de Santos Dumont (visite extérieure), Palais de Cristal, Palais Quitandinha (visite extérieure) et maison du chocolat Katz.",
+      de: "Erleben Sie dieses einzigartige Kapitel der brasilianischen und der Weltgeschichte. Über 200 Jahre Geschichte an einem einzigen Tag! Entdecken Sie prägende Ereignisse des ersten tropischen Kaiserreichs der Neuzeit. Das kaiserliche Petrópolis, 200 Jahre an einem Tag!\n\nDauer von etwa 12 Stunden (inklusive Anfahrt), mit Treffpunkt in Copacabana und Abfahrt um 8 Uhr.\n\nRoute: Kathedrale São Pedro de Alcântara, Casa do Alemão, Bohemia-Brauerei mit 3 Verkostungen (Donnerstag bis Sonntag), Kaiserpalast, Haus von Santos Dumont (von außen), Kristallpalast, Quitandinha-Palast (von außen) und Katz-Schokoladenhaus."
+    },
+    "preco": "R$ 400,00",
+    "duracao": {
+      pt: "Aproximadamente 12 horas (incluindo deslocamento), saindo de Copacabana às 8h",
+      en: "Approximately 12 hours (including travel), departing from Copacabana at 8 am",
+      es: "Aproximadamente 12 horas (incluyendo el desplazamiento), saliendo de Copacabana a las 8h",
+      fr: "Environ 12 heures (déplacement inclus), départ de Copacabana à 8h",
+      de: "Etwa 12 Stunden (inkl. Anfahrt), Abfahrt von Copacabana um 8 Uhr"
+    },
+    "inclusos": {
+      pt: [
+        "Transporte executivo",
+        "Guia de turismo credenciado",
+        "Almoço"
+      ],
+      en: [
+        "Executive transport",
+        "Accredited tour guide",
+        "Lunch"
+      ],
+      es: [
+        "Transporte ejecutivo",
+        "Guía de turismo acreditado",
+        "Almuerzo"
+      ],
+      fr: [
+        "Transport exécutif",
+        "Guide touristique agréé",
+        "Déjeuner"
+      ],
+      de: [
+        "Executive-Transport",
+        "Akkreditierter Reiseführer",
+        "Mittagessen"
+      ]
+    },
+    "imagens": [
+      "assets/passeios/petropolis/pet-just-a-brazilian-man-from-brazil-cc-by-2-0.jpg",
+      "assets/passeios/petropolis/pet-owner-cc-by-sa-3-0.jpg",
+      "assets/passeios/petropolis/pet-pexels-compt-br-djalmaphotos.jpg",
+      "assets/passeios/petropolis/pet-pexels-compt-br-jorginho-dj-2159500244.jpg",
+      "assets/passeios/petropolis/pet-pexels-compt-br-juliana-crillanovick-10474342.jpg",
+      "assets/passeios/petropolis/pet-vin-cius94-cc-by-sa-4-0.jpg",
+      "assets/passeios/petropolis/petr-pexels-compt-br-rodrigo-hammes-49914501.jpg",
+      "assets/passeios/petropolis/petro-vin-cius94-cc-by-sa-4-0.jpg",
+      "assets/passeios/petropolis/pierre-andr-cc-by-sa-4-0.jpg"
+    ],
     "video": null
   },
   {
