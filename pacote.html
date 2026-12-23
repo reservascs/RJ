@@ -398,7 +398,7 @@ function carregarPacote() {
 
         '<div class="booking-card">' +
               '<div class="price" id="booking-price">' + (pacote.id === 'helicoptero' ? '<span style="font-size:0.55em;font-weight:400;display:block;letter-spacing:0.01em;">a partir de</span>' : '') + pacote.precoDisplay + '<small>' + tInterface('pacote.porPessoa') + '</small></div>' +
-              '<a href="' + (pacote.linkPagamento || LINK_PAGAMENTO) + '" class="btn btn-primary btn-full">' + reservarLabel + '</a>' +
+              '<a href="' + (pacote.linkPagamento || LINK_PAGAMENTO) + '" target="_blank" rel="noopener" class="btn btn-primary btn-full">' + reservarLabel + '</a>' +
               '<div class="trust">' + pagamentoSeguroLabel + '</div>' +
             '</div>' +
       '</div>' +
