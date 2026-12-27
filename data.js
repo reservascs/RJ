@@ -1594,7 +1594,9 @@ const PACOTES = [
   {
     "id": "centro",
     "uf": "RJ",
-    "videos": ["https://www.youtube.com/embed/fNkqcc0b5wQ"],
+    "videos": [
+      "https://www.youtube.com/embed/fNkqcc0b5wQ"
+    ],
     "titulo": {
       pt: "Centro Histórico",
       en: "Historic Center",
@@ -1627,15 +1629,40 @@ const PACOTES = [
       de: "Dauer noch zu bestätigen"
     },
     "inclusos": {
-      pt: ["Guia local"],
-      en: ["Local guide"],
-      es: ["Guía local"],
-      fr: ["Guide local"],
-      de: ["Lokaler Guide"]
+      pt: [
+        "Guia local"
+      ],
+      en: [
+        "Local guide"
+      ],
+      es: [
+        "Guía local"
+      ],
+      fr: [
+        "Guide local"
+      ],
+      de: [
+        "Lokaler Guide"
+      ]
     },
-    "imagens": ["assets/passeios/centro/centro-1.jpg", "assets/passeios/centro/centro-2.jpg", "assets/passeios/centro/centro-3.jpg", "assets/passeios/centro/centro-4.jpg", "assets/passeios/centro/centro-5.jpg", "assets/passeios/centro/centro-6.jpg", "assets/passeios/centro/centro-7.jpg", "assets/passeios/centro/centro-8.jpg", "assets/passeios/centro/centro-9.jpg", "assets/passeios/centro/centro-10.jpg", "assets/passeios/centro/centro-11.jpg", "assets/passeios/centro/centro-12.jpg", "assets/passeios/centro/centro-13.jpg"],
+    "imagens": [
+      "assets/passeios/centro/centro-1.jpg",
+      "assets/passeios/centro/centro-2.jpg",
+      "assets/passeios/centro/centro-3.jpg",
+      "assets/passeios/centro/centro-4.jpg",
+      "assets/passeios/centro/centro-5.jpg",
+      "assets/passeios/centro/centro-6.jpg",
+      "assets/passeios/centro/centro-7.jpg",
+      "assets/passeios/centro/centro-8.jpg",
+      "assets/passeios/centro/centro-9.jpg",
+      "assets/passeios/centro/centro-10.jpg",
+      "assets/passeios/centro/centro-11.jpg",
+      "assets/passeios/centro/centro-12.jpg",
+      "assets/passeios/centro/centro-13.jpg"
+    ],
     "creditoFoto": "Foto do artesão Pacary Pataxó na Casa TUCUM: @SouMarianaMonteiro.",
-    "video": null
+    "video": null,
+    "linkPagamento": "https://brazilxcursions.com/passeio/centro-historico"
   },
 
   // ========== 19. PASSEIO DE BARCO GUANABARA ==========
@@ -1949,14 +1976,71 @@ const PACOTES = [
   {
     "id": "favela-tour",
     "uf": "RJ",
-    "videos": ["assets/passeios/favela-tour/favela-tour-video.mp4"],
-    "titulo": {"pt":"Favela Tour","en":"Favela Tour","es":"Favela Tour","fr":"Favela Tour","de":"Favela-Tour"},
+    "videos": [
+      "assets/passeios/favela-tour/favela-tour-video.mp4"
+    ],
+    "titulo": {
+      pt: "Favela Tour",
+      en: "Favela Tour",
+      es: "Favela Tour",
+      fr: "Favela Tour",
+      de: "Favela-Tour"
+    },
     "categoria": "cultura/cidade",
-    "tagline": {"pt":"A vida por trás do nome favela","en":"The life behind the name 'favela'","es":"La vida detrás del nombre 'favela'","fr":"La vie derrière le mot favela","de":"Das Leben hinter dem Namen Favela"},
-    "descricao": {"pt":"A Rocinha é a maior favela da América Latina, uma cidade dentro da cidade. Somos uma agência criada por um guia local (9 anos de experiência). A ideia desse passeio é mostrar a vida real dentro da favela e fazer você viver uma experiência local, social e cultural.\n\nNossos guias Pablo e Henrique nasceram na Rocinha e terão o prazer de contar a história deles. Você viverá em imersão por um dia na maior favela da América Latina. A experiência começa com os famosos moto-táxis que levam a um mirante com vista incrível. Em seguida, os visitantes descobrem uma casa típica, também com panorama incrível. A caminhada segue pelos becos da Rocinha (ruelas da favela), com a oportunidade de vivenciar um projeto social em torno da Capoeira, além de outros pontos culturais e surpresas.\n\nEm relação à segurança, a favela da Rocinha é um lugar seguro e os guias ficam com o visitante do início ao fim do passeio.\n\nEncontro: Estação de metrô São Conrado, saída A. O passeio inclui passeio de moto na favela até o ponto mais alto, entrada em um visual panorâmico, caminhada dentro dos becos e outros pontos culturais. Horário de início: todos os dias às 10h e às 14h. Idiomas: português, inglês, espanhol e francês. Ponto de partida: Metrô São Conrado / Rocinha (Saída A), Rua General Olímpio Mourão Filho, 320 - São Conrado, Rio de Janeiro - RJ; o visitante é buscado e levado de volta a este mesmo ponto de encontro.","en":"Rocinha is the largest favela in Latin America, a city within the city. We are an agency created by a local guide (9 years of experience). The idea of this tour is to show real life inside the favela and let you live a local, social and cultural experience.\n\nOur guides Pablo and Henrique were born in Rocinha and will be glad to share their story. You'll spend a day immersed in the largest favela in Latin America. The experience starts with the famous motorbike taxis that take you to a viewpoint with an amazing view. Then visitors discover a typical house, also with an incredible panorama. The walk continues through Rocinha's alleyways, with the chance to experience a social project around Capoeira, plus other cultural highlights and surprises.\n\nAs for safety, Rocinha is a safe place and the guides stay with visitors from start to finish.\n\nMeeting point: São Conrado subway station, exit A. The tour includes a motorbike ride in the favela up to the highest point, entrance to a panoramic viewpoint, a walk through the alleys and other cultural stops. Start times: every day at 10am and 2pm. Languages: Portuguese, English, Spanish and French. Departure point: São Conrado / Rocinha subway (Exit A), Rua General Olímpio Mourão Filho, 320 - São Conrado, Rio de Janeiro - RJ; visitors are picked up and dropped back at this same meeting point.","es":"Rocinha es la mayor favela de América Latina, una ciudad dentro de la ciudad. Somos una agencia creada por un guía local (9 años de experiencia). La idea de este paseo es mostrar la vida real dentro de la favela y hacerte vivir una experiencia local, social y cultural.\n\nNuestros guías Pablo y Henrique nacieron en Rocinha y estarán encantados de contarte su historia. Vivirás un día de inmersión en la mayor favela de América Latina. La experiencia comienza con los famosos mototaxis que llevan a un mirador con una vista increíble. Luego, los visitantes descubren una casa típica, también con un panorama increíble. La caminata continúa por los callejones de Rocinha, con la oportunidad de vivir un proyecto social en torno a la Capoeira, además de otros puntos culturales y sorpresas.\n\nEn cuanto a la seguridad, Rocinha es un lugar seguro y los guías acompañan al visitante de principio a fin.\n\nPunto de encuentro: estación de metro São Conrado, salida A. El paseo incluye recorrido en moto por la favela hasta el punto más alto, entrada a un mirador panorámico, caminata por los callejones y otros puntos culturales. Horarios de inicio: todos los días a las 10h y a las 14h. Idiomas: portugués, inglés, español y francés. Punto de partida: metro São Conrado / Rocinha (salida A), Rua General Olímpio Mourão Filho, 320 - São Conrado, Río de Janeiro - RJ; se recoge y se devuelve al visitante en este mismo punto de encuentro.","fr":"La Rocinha est la plus grande favela d'Amérique latine, une ville dans la ville. Nous sommes une agence créée par un guide local (9 ans d'expérience). L'idée de cette visite est de montrer la vraie vie à l'intérieur de la favela et de vous faire vivre une expérience locale, sociale et culturelle.\n\nNos guides Pablo et Henrique sont nés à la Rocinha et se feront un plaisir de raconter leur histoire. Vous vivrez une journée d'immersion dans la plus grande favela d'Amérique latine. L'expérience commence par les fameux moto-taxis qui mènent à un belvédère avec une vue incroyable. Ensuite, les visiteurs découvrent une maison typique, elle aussi dotée d'un panorama incroyable. La marche se poursuit dans les ruelles de la Rocinha, avec la possibilité de découvrir un projet social autour de la Capoeira, ainsi que d'autres points culturels et surprises.\n\nCôté sécurité, la Rocinha est un lieu sûr et les guides restent avec le visiteur du début à la fin.\n\nPoint de rencontre : station de métro São Conrado, sortie A. La visite comprend une balade à moto dans la favela jusqu'au point le plus haut, l'entrée à un belvédère panoramique, une marche dans les ruelles et d'autres points culturels. Horaires de départ : tous les jours à 10h et à 14h. Langues : portugais, anglais, espagnol et français. Point de départ : métro São Conrado / Rocinha (sortie A), Rua General Olímpio Mourão Filho, 320 - São Conrado, Rio de Janeiro - RJ ; le visiteur est pris en charge et ramené à ce même point de rencontre.","de":"Die Rocinha ist die größte Favela Lateinamerikas, eine Stadt in der Stadt. Wir sind eine Agentur, gegründet von einem einheimischen Guide (9 Jahre Erfahrung). Ziel dieser Tour ist es, das echte Leben in der Favela zu zeigen und Sie ein lokales, soziales und kulturelles Erlebnis erfahren zu lassen.\n\nUnsere Guides Pablo und Henrique sind in der Rocinha geboren und erzählen Ihnen gern ihre Geschichte. Sie verbringen einen Tag lang eintauchend in der größten Favela Lateinamerikas. Das Erlebnis beginnt mit den berühmten Motorradtaxis, die zu einem Aussichtspunkt mit fantastischem Blick führen. Danach entdecken die Besucher ein typisches Haus, ebenfalls mit unglaublichem Panorama. Der Rundgang führt weiter durch die Gassen der Rocinha, mit der Gelegenheit, ein soziales Projekt rund um die Capoeira zu erleben, sowie weitere kulturelle Höhepunkte und Überraschungen.\n\nZur Sicherheit: Die Rocinha ist ein sicherer Ort und die Guides bleiben von Anfang bis Ende beim Besucher.\n\nTreffpunkt: U-Bahn-Station São Conrado, Ausgang A. Die Tour umfasst eine Motorradfahrt in der Favela bis zum höchsten Punkt, den Eintritt zu einem Panorama-Aussichtspunkt, einen Spaziergang durch die Gassen und weitere kulturelle Stationen. Startzeiten: täglich um 10 und 14 Uhr. Sprachen: Portugiesisch, Englisch, Spanisch und Französisch. Ausgangspunkt: U-Bahn São Conrado / Rocinha (Ausgang A), Rua General Olímpio Mourão Filho, 320 - São Conrado, Rio de Janeiro - RJ; der Besucher wird abgeholt und zu diesem Treffpunkt zurückgebracht."},
-    "preco": "R$ 180,00",
-    "duracao": {"pt":"2h30 a 3 horas","en":"2.5 to 3 hours","es":"2h30 a 3 horas","fr":"2h30 à 3 heures","de":"2,5 bis 3 Stunden"},
-    "inclusos": {"pt":["Moto-táxi dentro da favela","Guia local","Visita a casa típica com vista panorâmica","Vivência de projeto social de Capoeira"],"en":["Motorbike taxi inside the favela","Local guide","Visit to a typical house with panoramic view","Experience of a Capoeira social project"],"es":["Mototaxi dentro de la favela","Guía local","Visita a una casa típica con vista panorámica","Vivencia de un proyecto social de Capoeira"],"fr":["Moto-taxi dans la favela","Guide local","Visite d'une maison typique avec vue panoramique","Immersion dans un projet social de Capoeira"],"de":["Motorradtaxi in der Favela","Lokaler Guide","Besuch eines typischen Hauses mit Panoramablick","Erlebnis eines sozialen Capoeira-Projekts"]},
+    "tagline": {
+      pt: "A vida por trás do nome favela",
+      en: "The life behind the name 'favela'",
+      es: "La vida detrás del nombre 'favela'",
+      fr: "La vie derrière le mot favela",
+      de: "Das Leben hinter dem Namen Favela"
+    },
+    "descricao": {
+      pt: "A Rocinha é a maior favela da América Latina, uma cidade dentro da cidade. Somos uma agência criada por um guia local (9 anos de experiência). A ideia desse passeio é mostrar a vida real dentro da favela e fazer você viver uma experiência local, social e cultural.\n\nNossos guias Pablo e Henrique nasceram na Rocinha e terão o prazer de contar a história deles. Você viverá em imersão por um dia na maior favela da América Latina. A experiência começa com os famosos moto-táxis que levam a um mirante com vista incrível. Em seguida, os visitantes descobrem uma casa típica, também com panorama incrível. A caminhada segue pelos becos da Rocinha (ruelas da favela), com a oportunidade de vivenciar um projeto social em torno da Capoeira, além de outros pontos culturais e surpresas.\n\nEm relação à segurança, a favela da Rocinha é um lugar seguro e os guias ficam com o visitante do início ao fim do passeio.\n\nEncontro: Estação de metrô São Conrado, saída A. O passeio inclui passeio de moto na favela até o ponto mais alto, entrada em um visual panorâmico, caminhada dentro dos becos e outros pontos culturais. Horário de início: todos os dias às 10h e às 14h. Idiomas: português, inglês, espanhol e francês. Ponto de partida: Metrô São Conrado / Rocinha (Saída A), Rua General Olímpio Mourão Filho, 320 - São Conrado, Rio de Janeiro - RJ; o visitante é buscado e levado de volta a este mesmo ponto de encontro.",
+      en: "Rocinha is the largest favela in Latin America, a city within the city. We are an agency created by a local guide (9 years of experience). The idea of this tour is to show real life inside the favela and let you live a local, social and cultural experience.\n\nOur guides Pablo and Henrique were born in Rocinha and will be glad to share their story. You'll spend a day immersed in the largest favela in Latin America. The experience starts with the famous motorbike taxis that take you to a viewpoint with an amazing view. Then visitors discover a typical house, also with an incredible panorama. The walk continues through Rocinha's alleyways, with the chance to experience a social project around Capoeira, plus other cultural highlights and surprises.\n\nAs for safety, Rocinha is a safe place and the guides stay with visitors from start to finish.\n\nMeeting point: São Conrado subway station, exit A. The tour includes a motorbike ride in the favela up to the highest point, entrance to a panoramic viewpoint, a walk through the alleys and other cultural stops. Start times: every day at 10am and 2pm. Languages: Portuguese, English, Spanish and French. Departure point: São Conrado / Rocinha subway (Exit A), Rua General Olímpio Mourão Filho, 320 - São Conrado, Rio de Janeiro - RJ; visitors are picked up and dropped back at this same meeting point.",
+      es: "Rocinha es la mayor favela de América Latina, una ciudad dentro de la ciudad. Somos una agencia creada por un guía local (9 años de experiencia). La idea de este paseo es mostrar la vida real dentro de la favela y hacerte vivir una experiencia local, social y cultural.\n\nNuestros guías Pablo y Henrique nacieron en Rocinha y estarán encantados de contarte su historia. Vivirás un día de inmersión en la mayor favela de América Latina. La experiencia comienza con los famosos mototaxis que llevan a un mirador con una vista increíble. Luego, los visitantes descubren una casa típica, también con un panorama increíble. La caminata continúa por los callejones de Rocinha, con la oportunidad de vivir un proyecto social en torno a la Capoeira, además de otros puntos culturales y sorpresas.\n\nEn cuanto a la seguridad, Rocinha es un lugar seguro y los guías acompañan al visitante de principio a fin.\n\nPunto de encuentro: estación de metro São Conrado, salida A. El paseo incluye recorrido en moto por la favela hasta el punto más alto, entrada a un mirador panorámico, caminata por los callejones y otros puntos culturales. Horarios de inicio: todos los días a las 10h y a las 14h. Idiomas: portugués, inglés, español y francés. Punto de partida: metro São Conrado / Rocinha (salida A), Rua General Olímpio Mourão Filho, 320 - São Conrado, Río de Janeiro - RJ; se recoge y se devuelve al visitante en este mismo punto de encuentro.",
+      fr: "La Rocinha est la plus grande favela d'Amérique latine, une ville dans la ville. Nous sommes une agence créée par un guide local (9 ans d'expérience). L'idée de cette visite est de montrer la vraie vie à l'intérieur de la favela et de vous faire vivre une expérience locale, sociale et culturelle.\n\nNos guides Pablo et Henrique sont nés à la Rocinha et se feront un plaisir de raconter leur histoire. Vous vivrez une journée d'immersion dans la plus grande favela d'Amérique latine. L'expérience commence par les fameux moto-taxis qui mènent à un belvédère avec une vue incroyable. Ensuite, les visiteurs découvrent une maison typique, elle aussi dotée d'un panorama incroyable. La marche se poursuit dans les ruelles de la Rocinha, avec la possibilité de découvrir un projet social autour de la Capoeira, ainsi que d'autres points culturels et surprises.\n\nCôté sécurité, la Rocinha est un lieu sûr et les guides restent avec le visiteur du début à la fin.\n\nPoint de rencontre : station de métro São Conrado, sortie A. La visite comprend une balade à moto dans la favela jusqu'au point le plus haut, l'entrée à un belvédère panoramique, une marche dans les ruelles et d'autres points culturels. Horaires de départ : tous les jours à 10h et à 14h. Langues : portugais, anglais, espagnol et français. Point de départ : métro São Conrado / Rocinha (sortie A), Rua General Olímpio Mourão Filho, 320 - São Conrado, Rio de Janeiro - RJ ; le visiteur est pris en charge et ramené à ce même point de rencontre.",
+      de: "Die Rocinha ist die größte Favela Lateinamerikas, eine Stadt in der Stadt. Wir sind eine Agentur, gegründet von einem einheimischen Guide (9 Jahre Erfahrung). Ziel dieser Tour ist es, das echte Leben in der Favela zu zeigen und Sie ein lokales, soziales und kulturelles Erlebnis erfahren zu lassen.\n\nUnsere Guides Pablo und Henrique sind in der Rocinha geboren und erzählen Ihnen gern ihre Geschichte. Sie verbringen einen Tag lang eintauchend in der größten Favela Lateinamerikas. Das Erlebnis beginnt mit den berühmten Motorradtaxis, die zu einem Aussichtspunkt mit fantastischem Blick führen. Danach entdecken die Besucher ein typisches Haus, ebenfalls mit unglaublichem Panorama. Der Rundgang führt weiter durch die Gassen der Rocinha, mit der Gelegenheit, ein soziales Projekt rund um die Capoeira zu erleben, sowie weitere kulturelle Höhepunkte und Überraschungen.\n\nZur Sicherheit: Die Rocinha ist ein sicherer Ort und die Guides bleiben von Anfang bis Ende beim Besucher.\n\nTreffpunkt: U-Bahn-Station São Conrado, Ausgang A. Die Tour umfasst eine Motorradfahrt in der Favela bis zum höchsten Punkt, den Eintritt zu einem Panorama-Aussichtspunkt, einen Spaziergang durch die Gassen und weitere kulturelle Stationen. Startzeiten: täglich um 10 und 14 Uhr. Sprachen: Portugiesisch, Englisch, Spanisch und Französisch. Ausgangspunkt: U-Bahn São Conrado / Rocinha (Ausgang A), Rua General Olímpio Mourão Filho, 320 - São Conrado, Rio de Janeiro - RJ; der Besucher wird abgeholt und zu diesem Treffpunkt zurückgebracht."
+    },
+    "preco": "R$ 220,00",
+    "duracao": {
+      pt: "2h30 a 3 horas",
+      en: "2.5 to 3 hours",
+      es: "2h30 a 3 horas",
+      fr: "2h30 à 3 heures",
+      de: "2,5 bis 3 Stunden"
+    },
+    "inclusos": {
+      pt: [
+        "Moto-táxi dentro da favela",
+        "Guia local",
+        "Visita a casa típica com vista panorâmica",
+        "Vivência de projeto social de Capoeira"
+      ],
+      en: [
+        "Motorbike taxi inside the favela",
+        "Local guide",
+        "Visit to a typical house with panoramic view",
+        "Experience of a Capoeira social project"
+      ],
+      es: [
+        "Mototaxi dentro de la favela",
+        "Guía local",
+        "Visita a una casa típica con vista panorámica",
+        "Vivencia de un proyecto social de Capoeira"
+      ],
+      fr: [
+        "Moto-taxi dans la favela",
+        "Guide local",
+        "Visite d'une maison typique avec vue panoramique",
+        "Immersion dans un projet social de Capoeira"
+      ],
+      de: [
+        "Motorradtaxi in der Favela",
+        "Lokaler Guide",
+        "Besuch eines typischen Hauses mit Panoramablick",
+        "Erlebnis eines sozialen Capoeira-Projekts"
+      ]
+    },
     "imagens": [
       "assets/passeios/favela-tour/favela-tour3.jpg",
       "assets/passeios/favela-tour/favela-tour1.jpg",
