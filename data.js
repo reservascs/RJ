@@ -923,7 +923,9 @@ const PACOTES = [
     "id": "parasail",
     "linkPagamento": "https://brazilxcursions.com/passeio/voo-de-parasail",
     "uf": "RJ",
-    "videos": ["https://www.youtube.com/embed/d_c5uf8P9vA"],
+    "videos": [
+      "https://www.youtube.com/embed/d_c5uf8P9vA"
+    ],
     "titulo": {
       pt: "Parasail no Rio de Janeiro",
       en: "Parasail over Rio de Janeiro",
@@ -946,7 +948,7 @@ const PACOTES = [
       fr: "Le parasail est la façon la plus paisible et panoramique de ressentir l'émotion de voler : attaché à un parachute spécial et tracté par un bateau, vous montez doucement à des dizaines de mètres au-dessus de la mer, tandis que Rio de Janeiro s'ouvre sous vous — les plages, le Pain de Sucre, les montagnes et le bleu de l'Atlantique à perte de vue.\n\nLe décollage et l'atterrissage se font directement depuis le bateau, en douceur et en toute sécurité, sans expérience préalable requise. C'est une activité accessible à différents âges et profils, parfaite pour les couples, les familles et les groupes d'amis à la recherche d'une expérience unique et pleine de photos incroyables. Des options de vol double ou triple sont disponibles pour partager le moment.\n\nLà-haut, ce qui règne, c'est la sensation de silence et de liberté, avec une vue aérienne des plages et des sites emblématiques de Rio. Vous volez toujours accompagné par une équipe expérimentée et avec tout l'équipement de sécurité.\n\nL'activité dépend des conditions favorables de mer et de vent et peut être reprogrammée en cas de mauvais temps. Des consignes de poids et d'âge sont fournies lors de la réservation. Apportez un maillot de bain, de la crème solaire et soyez prêt à vous mouiller un peu au départ et à l'arrivée.",
       de: "Parasailing ist die friedlichste und malerischste Art, den Nervenkitzel des Fliegens zu erleben: Mit einem speziellen Fallschirm an ein Motorboot gebunden, schweben Sie sanft Dutzende von Metern über dem Meer, während sich Rio de Janeiro unter Ihnen ausbreitet — die Strände, der Zuckerhut, die Berge und das Blau des Atlantiks, so weit das Auge reicht.\n\nStart und Landung erfolgen direkt vom Boot aus, sanft und sicher, ohne Vorkenntnisse. Es ist eine Aktivität, die für verschiedene Altersgruppen und Profile zugänglich ist, perfekt für Paare, Familien und Freundesgruppen, die ein einzigartiges Erlebnis voller unglaublicher Fotos suchen. Doppel- oder Dreifachflugoptionen sind verfügbar, um den Moment zu teilen.\n\nOben angekommen, herrscht ein Gefühl von Stille und Freiheit, mit einem Blick aus der Vogelperspektive auf die Strände und die Wahrzeichen von Rio. Sie fliegen immer in Begleitung eines erfahrenen Teams und mit aller Sicherheitsausrüstung.\n\nDie Aktivität hängt von günstigen See- und Windbedingungen ab und kann bei schlechtem Wetter verschoben werden. Gewichts- und Altersangaben werden bei der Buchung mitgeteilt. Nehmen Sie Badekleidung, Sonnenschutzmittel und die Bereitschaft mit, sich beim Start und bei der Landung ein wenig nass zu machen."
     },
-    "preco": "R$ 500,00",
+    "preco": "R$ 550,00",
     "duracao": {
       pt: "Cerca de 15 minutos de voo (experiência total em torno de 1 hora)",
       en: "About 15 minutes of flight (total experience around 1 hour)",
@@ -986,7 +988,14 @@ const PACOTES = [
         "Doppel- oder Dreifachflugoption"
       ]
     },
-    "imagens": ["assets/passeios/parasail/parasail-1.jpg", "assets/passeios/parasail/parasail-2.jpg", "assets/passeios/parasail/parasail-3.jpg", "assets/passeios/parasail/parasail-4.jpg", "assets/passeios/parasail/parasail-5.jpg", "assets/passeios/parasail/parasail-6.jpg"]
+    "imagens": [
+      "assets/passeios/parasail/parasail-1.jpg",
+      "assets/passeios/parasail/parasail-2.jpg",
+      "assets/passeios/parasail/parasail-3.jpg",
+      "assets/passeios/parasail/parasail-4.jpg",
+      "assets/passeios/parasail/parasail-5.jpg",
+      "assets/passeios/parasail/parasail-6.jpg"
+    ]
   },
 
   // ========== 2. ARRAIAL DO CABO ==========
@@ -2100,7 +2109,8 @@ const PACOTES = [
       "assets/passeios/favela-tour/favela-tour4.jpg",
       "assets/passeios/favela-tour/favela-tour5.jpg"
     ],
-    "video": null
+    "video": null,
+    "linkPagamento": "https://brazilxcursions.com/passeio/favela-tour"
   },
   {
     "id": "stand-up",
@@ -2313,7 +2323,7 @@ const PACOTES = [
     "categoria": "praia/ilha",
     "tagline": "Fauna urbana no coração da Barra da Tijuca",
     "descricao": "A Ilha da Gigóia aqui no Rio é um arquipélago com cerca de dez ilhas no começo da Barra, e lá você encontra uma atmosfera de paz e natureza.\nEsse passeio é ótimo pra ser feito com amigos, família e até mesmo com aquela pessoa especial.\nO Roteiro:\nVocê entra no barco e o guia começa o percurso por entre os canais, passando por restaurantes, vê a arquitetura das casas, avista os animais e no final você encontra o refúgio dos jacarés em seu habitat natural.\nVem você também conhecer a nossa Veneza Carioca!",
-    "preco": "R$ 70,00",
+    "preco": "R$ 75,00",
     "duracao": "2 horas",
     "inclusos": [
       "barco",
