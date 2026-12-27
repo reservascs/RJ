@@ -1491,7 +1491,9 @@ const PACOTES = [
     "id": "aula-surf",
     "linkPagamento": "https://brazilxcursions.com/passeio/aula-de-surf",
     "uf": "RJ",
-    "videos": ["https://www.youtube.com/embed/kNKE7rKztZw"],
+    "videos": [
+      "https://www.youtube.com/embed/kNKE7rKztZw"
+    ],
     "titulo": {
       pt: "Aulas de Surf",
       en: "Surf Lessons",
@@ -1514,7 +1516,7 @@ const PACOTES = [
       fr: "Venez pratiquer l'un des sports les plus traditionnels de Rio de Janeiro avec un professeur spécialisé et un cadre spectaculaire ! Les cours ont lieu quotidiennement, en respectant les conditions de la mer, et sont pour tous les niveaux. Le professeur guide l'élève en toute sécurité pour profiter au mieux du surf à Rio de Janeiro. Les horaires sont de 6h à 18h, avec tout l'équipement nécessaire pour les cours. Ce cours est adapté aux personnes qui ont une certaine familiarité avec la mer et qui savent nager. Le sport, c'est la santé, il y a des défis à relever, mais apprendre quelque chose de nouveau nous rendra toujours meilleurs. Aloha !\n\nCours de surf : apprenez à surfer à Ipanema.",
       de: "Kommen Sie und üben Sie eine der traditionellsten Sportarten von Rio de Janeiro mit einem spezialisierten Lehrer und einer spektakulären Kulisse! Der Unterricht findet täglich statt, unter Berücksichtigung der Meeresbedingungen, und ist für alle Niveaus geeignet. Der Lehrer führt den Schüler sicher an, um das Beste aus dem Surfen in Rio de Janeiro zu machen. Die Zeiten sind von 6 bis 18 Uhr, mit der gesamten notwendigen Ausrüstung für den Unterricht. Dieser Unterricht ist für Personen geeignet, die etwas Vertrautheit mit dem Meer haben und schwimmen können. Sport ist Gesundheit, es gibt Herausforderungen zu meistern, aber etwas Neues zu lernen wird uns immer zu besseren Menschen machen. Aloha!\n\nSurfunterricht: Lernen Sie in Ipanema surfen."
     },
-    "preco": "R$ 150,00",
+    "preco": "R$ 160,00",
     "duracao": {
       pt: "Diariamente, de manhã e à tarde, das 6h às 18h (conforme condições do mar)",
       en: "Daily, morning and afternoon, from 6am to 6pm (depending on sea conditions)",
@@ -1523,13 +1525,36 @@ const PACOTES = [
       de: "Täglich, morgens und nachmittags, von 6 bis 18 Uhr (je nach Meeresbedingungen)"
     },
     "inclusos": {
-      pt: ["Prancha de surf", "Roupas apropriadas (roupa de neoprene)"],
-      en: ["Surfboard", "Appropriate clothing (wetsuit)"],
-      es: ["Tabla de surf", "Ropa adecuada (traje de neopreno)"],
-      fr: ["Planche de surf", "Vêtements appropriés (combinaison néoprène)"],
-      de: ["Surfbrett", "Angemessene Kleidung (Neoprenanzug)"]
+      pt: [
+        "Prancha de surf",
+        "Roupas apropriadas (roupa de neoprene)"
+      ],
+      en: [
+        "Surfboard",
+        "Appropriate clothing (wetsuit)"
+      ],
+      es: [
+        "Tabla de surf",
+        "Ropa adecuada (traje de neopreno)"
+      ],
+      fr: [
+        "Planche de surf",
+        "Vêtements appropriés (combinaison néoprène)"
+      ],
+      de: [
+        "Surfbrett",
+        "Angemessene Kleidung (Neoprenanzug)"
+      ]
     },
-    "imagens": ["assets/passeios/aula-surf/aula-surf-1.jpg", "assets/passeios/aula-surf/aula-surf-2.jpg", "assets/passeios/aula-surf/aula-surf-3.jpg", "assets/passeios/aula-surf/aula-surf-4.jpg", "assets/passeios/aula-surf/aula-surf-5.jpg", "assets/passeios/aula-surf/aula-surf-6.jpg", "assets/passeios/aula-surf/aula-surf-7.jpg"],
+    "imagens": [
+      "assets/passeios/aula-surf/aula-surf-1.jpg",
+      "assets/passeios/aula-surf/aula-surf-2.jpg",
+      "assets/passeios/aula-surf/aula-surf-3.jpg",
+      "assets/passeios/aula-surf/aula-surf-4.jpg",
+      "assets/passeios/aula-surf/aula-surf-5.jpg",
+      "assets/passeios/aula-surf/aula-surf-6.jpg",
+      "assets/passeios/aula-surf/aula-surf-7.jpg"
+    ],
     "creditoFoto": "Fotos: surf Flávio Amieiro, CC BY-SA 3.0 (Wikimedia Commons); thales-araujo-99818442 (Pexels); thales-ricardo-araujo-100707802 (Pexels) — uso livre.",
     "video": null
   },
@@ -1539,7 +1564,9 @@ const PACOTES = [
     "id": "ilhas-tijucas",
     "linkPagamento": "https://brazilxcursions.com/passeio/ilhas-tijucas",
     "uf": "RJ",
-    "videos": ["https://www.youtube.com/embed/z8caF930tow"],
+    "videos": [
+      "https://www.youtube.com/embed/z8caF930tow"
+    ],
     "titulo": {
       pt: "Ilhas Tijucas - Entre a Cidade e o Horizonte Azul",
       en: "Tijucas Islands - Between the City and the Blue Horizon",
@@ -1562,7 +1589,7 @@ const PACOTES = [
       fr: "Les Îles Tijucas sont comme un don et un soulagement pour ceux qui aiment les beautés terrestres de Rio : vous arrivez sur l'île et découvrez un paradis caché dans notre mer, des eaux cristallines et une vue panoramique sur la ville. C'est une aventure pratique et moderne pour ceux qui veulent explorer et nager au-delà de la plage.\n\nLa dynamique est simple : le matin, vous prenez un petit bateau à la Praia dos Amores, dans la Barra da Tijuca, et après 5 minutes de navigation en mer, sentant la brise marine et les doux vents de l'Atlantique, vous arrivez à un archipel de 3 îles qui composent ce que nous appelons les Îles Tijucas. Une fois sur place, vous comprenez que la beauté de la ville va au-delà des plages et des montagnes. L'équipe responsable de la visite est très attentive et offre tout le soutien nécessaire pour ceux qui veulent profiter de la mer et s'amuser, avec des planches de stand-up paddle et des accessoires aquatiques disponibles pour tous les âges.\n\nDécouvrez un paradis caché au cœur de Rio de Janeiro : les Îles Tijucas. Un refuge naturel au milieu de l'océan, où des eaux cristallines rencontrent des formations rocheuses impressionnantes et une vie marine vibrante. Le trajet est effectué dans des embarcations sûres et confortables, conduites par des professionnels expérimentés.\n\nGrâce au partenariat entre Casa São Conrado et Ilhas Tijucas Tur, cette visite est plus accessible que jamais : pour R$200 par personne (les enfants entre 5 et 10 ans paient R$100), vous avez le transport en bateau, l'assistance sur l'île et de l'eau et du maté offerts pour profiter de chaque moment sans souci. La visite est pour toute la famille, autorisée pour les enfants à partir de 5 ans, avec des nouilles pour flotter dans l'eau.\n\nCe qui vous attend : activités sur l'île avec stand-up paddle, bouées de loisir et masques de plongée ; guides autorisés garantissant la sécurité ; boissons rafraîchissantes gratuites à bord (eau et thé maté glacé). Départs quotidiens à 8h, 11h et 14h, d'une durée totale d'environ 4 heures. La visite n'est pas recommandée pour les enfants de moins de 5 ans.",
       de: "Die Tijucas-Inseln sind wie ein Geschenk und eine Erleichterung für diejenigen, die die landschaftlichen Schönheiten Rios lieben: Sie kommen auf der Insel an und entdecken ein verstecktes Paradies in unserem Meer, kristallklares Wasser und einen Panoramablick auf die Stadt. Es ist ein praktisches und modernes Abenteuer für diejenigen, die über den Strand hinaus erkunden und schwimmen möchten.\n\nDie Dynamik ist einfach: Am Morgen nehmen Sie ein kleines Boot an der Praia dos Amores in der Barra da Tijuca, und nach 5 Minuten Fahrt auf dem Meer, mit der Meeresbrise und den sanften atlantischen Winden, erreichen Sie ein Archipel von 3 Inseln, die wir Tijucas-Inseln nennen. Dort angekommen, verstehen Sie, dass die Schönheit der Stadt über Strände und Berge hinausgeht. Das Team, das für die Tour verantwortlich ist, ist sehr aufmerksam und bietet alle notwendige Unterstützung für diejenigen, die das Meer genießen und Spaß haben möchten, mit Stand-up-Paddle-Brettern und Wasserzubehör für alle Altersgruppen.\n\nEntdecken Sie ein verstecktes Paradies im Herzen von Rio de Janeiro: die Tijucas-Inseln. Ein natürlicher Zufluchtsort mitten im Ozean, wo kristallklares Wasser auf beeindruckende Felsformationen und ein lebendiges Meeresleben trifft. Die Fahrt erfolgt in sicheren und komfortablen Booten, die von erfahrenen Fachleuten gefahren werden.\n\nDank der Partnerschaft zwischen Casa São Conrado und Ilhas Tijucas Tur ist diese Tour zugänglicher denn je: Für R$200 pro Person (Kinder zwischen 5 und 10 Jahren zahlen R$100) erhalten Sie Bootstransport, Betreuung auf der Insel und kostenloses Wasser und Mate-Tee, um jeden Moment ohne Sorgen zu genießen. Die Tour ist für die ganze Familie geeignet, für Kinder ab 5 Jahren, mit Nudeln zum Schweben im Wasser.\n\nWas Sie erwartet: Aktivitäten auf der Insel mit Stand-up-Paddle, Freizeitbojen und Schnorchelmasken; autorisierte Guides für Ihre Sicherheit; kostenlose erfrischende Getränke an Bord (Wasser und Eistee). Tägliche Abfahrten um 8, 11 und 14 Uhr, mit einer Gesamtdauer von etwa 4 Stunden. Die Tour wird für Kinder unter 5 Jahren nicht empfohlen."
     },
-    "preco": "R$ 200,00",
+    "preco": "R$ 220,00",
     "duracao": {
       pt: "Aproximadamente 4 horas (saídas diárias às 8h, 11h e 14h)",
       en: "Approximately 4 hours (daily departures at 8am, 11am and 2pm)",
@@ -1571,11 +1598,36 @@ const PACOTES = [
       de: "Etwa 4 Stunden (tägliche Abfahrten um 8, 11 und 14 Uhr)"
     },
     "inclusos": {
-      pt: ["Transporte de barco", "Assistência na ilha", "Água e chá-mate liberados", "Pranchas de stand-up, boias e máscaras de mergulho"],
-      en: ["Boat transportation", "Assistance on the island", "Free water and mate tea", "Stand-up paddle boards, buoys and snorkeling masks"],
-      es: ["Transporte en barco", "Asistencia en la isla", "Agua y té mate liberados", "Tablas de stand-up, boyas y máscaras de buceo"],
-      fr: ["Transport en bateau", "Assistance sur l'île", "Eau et thé maté offerts", "Planches de stand-up paddle, bouées et masques de plongée"],
-      de: ["Bootstransport", "Betreuung auf der Insel", "Kostenloses Wasser und Mate-Tee", "Stand-up-Paddle-Bretter, Bojen und Schnorchelmasken"]
+      pt: [
+        "Transporte de barco",
+        "Assistência na ilha",
+        "Água e chá-mate liberados",
+        "Pranchas de stand-up, boias e máscaras de mergulho"
+      ],
+      en: [
+        "Boat transportation",
+        "Assistance on the island",
+        "Free water and mate tea",
+        "Stand-up paddle boards, buoys and snorkeling masks"
+      ],
+      es: [
+        "Transporte en barco",
+        "Asistencia en la isla",
+        "Agua y té mate liberados",
+        "Tablas de stand-up, boyas y máscaras de buceo"
+      ],
+      fr: [
+        "Transport en bateau",
+        "Assistance sur l'île",
+        "Eau et thé maté offerts",
+        "Planches de stand-up paddle, bouées et masques de plongée"
+      ],
+      de: [
+        "Bootstransport",
+        "Betreuung auf der Insel",
+        "Kostenloses Wasser und Mate-Tee",
+        "Stand-up-Paddle-Bretter, Bojen und Schnorchelmasken"
+      ]
     },
     "imagens": [
       "https://commons.wikimedia.org/wiki/Special:FilePath/Ilhas%20Tijucas%20by%20Diego%20Baravelli%2001.jpg?width=1600",
@@ -1620,7 +1672,7 @@ const PACOTES = [
       fr: "Plongez dans le passé de Rio avec une visite qui comprend des monuments de l'ère coloniale, des places vibrantes et des merveilles de l'architecture moderne. Personnalisez votre expérience en visitant des lieux comme le Real Gabinete Português de Leitura — l'une des plus belles bibliothèques du monde — en admirant la grandeur de la Cathédrale Métropolitaine ou en dégustant un café brésilien spécial dans un café historique. L'itinéraire peut également inclure un arrêt à Cinelândia, où se trouve le grandiose Theatro Municipal, ainsi qu'une promenade le long de l'Escadaria Selarón et des Arches de Lapa — faisant partie de l'ancien système d'aqueducs de la ville — d'où l'on peut apercevoir le tramway de Santa Teresa.\n\nAttention, amateurs de gastronomie ! C'est l'occasion d'explorer la ville comme un habitant local et de goûter à la cuisine de rue tout en découvrant des trésors locaux, des patrimoines historiques et l'art urbain.",
       de: "Tauchen Sie ein in Rios Vergangenheit mit einer Tour, die Wahrzeichen aus der Kolonialzeit, lebendige Plätze und Wunder der modernen Architektur umfasst. Personalisieren Sie Ihr Erlebnis, indem Sie Orte wie das Real Gabinete Português de Leitura besuchen — eine der schönsten Bibliotheken der Welt —, die Pracht der Metropolitankathedrale bewundern oder einen speziellen brasilianischen Kaffee in einem historischen Café genießen. Die Route kann auch einen Halt in Cinelândia beinhalten, wo sich das großartige Theatro Municipal befindet, sowie einen Spaziergang entlang der Selarón-Treppe und der Lapa-Bögen — Teil des alten Aquäduktsystems der Stadt — von wo aus man die Santa Teresa-Straßenbahn sehen kann.\n\nAchtung, Feinschmecker! Dies ist eine Gelegenheit, die Stadt wie ein Einheimischer zu erkunden und Streetfood zu probieren, während Sie lokale Schätze, historisches Erbe und Urban Art entdecken."
     },
-    "preco": "R$ 250,00",
+    "preco": "R$ 300,00",
     "duracao": {
       pt: "Duração a confirmar",
       en: "Duration to be confirmed",
